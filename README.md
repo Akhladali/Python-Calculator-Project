@@ -61,6 +61,9 @@ python scientific_calculator.py
 - Unit converter
 - Better UI design
 
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/038a9b3b-183d-43c2-bec3-235e2dbbb206" />
+
+
 ## Author
 
 Mohd Akhlad Hafeez
